@@ -1,0 +1,1056 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://docs.google.com/document/u/0/d/16Xu-s8l5rzg-MLHrvbF987fvWOZz63kY9uU4tNKr7Lk/mobilebasic?hl=en-GB
+Subject: Unlimited Football 27 - Multiplayer and Matchmaking
+Date: Fri, 18 Dec 2026 13:07:12 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--icJwSlrSjClJVqFnaoKQk4Erc4zND9fMQjsfMZJ0d2----"
+
+
+------MultipartBoundary--icJwSlrSjClJVqFnaoKQk4Erc4zND9fMQjsfMZJ0d2----
+Content-Type: text/html
+Content-ID: <frame-69204181A2EF568BABAD992A1118CF80@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://docs.google.com/document/u/0/d/16Xu-s8l5rzg-MLHrvbF987fvWOZz63kY9uU4tNKr7Lk/mobilebasic?hl=en-GB
+
+<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-38d58472-f56d-4f6e-acce-1e8431aae888@mhtml.blink" /><link rel="stylesheet" type="text/css" href="cid:css-c005ab29-6d0b-43bb-9878-50fda20df68c@mhtml.blink" /><link rel="stylesheet" type="text/css" href="cid:css-fb24b2c4-b1a0-49f1-941a-6849c9cb4e0d@mhtml.blink" /><title>Unlimited Football 27 - Multiplayer and Matchmaking</title><link rel="shortcut icon" href="https://ssl.gstatic.com/docs/documents/images/docs-favicon-2026-v2.ico"><meta property="og:title" content="Unlimited Football 27 - Multiplayer and Matchmaking"><meta property="og:type" content="article"><meta property="og:site_name" content="Google Docs"><meta property="og:url" content="https://docs.google.com/document/u/0/d/16Xu-s8l5rzg-MLHrvbF987fvWOZz63kY9uU4tNKr7Lk/mobilebasic?hl=en-GB&amp;usp=embed_facebook"><meta property="og:description" content="Unlimited Football 27: Multiplayer and Matchmaking Features 1. Overview This document outlines the core multiplayer and matchmaking architecture and feature set for Unlimited Football 27, designed for high-performance, low-latency competitive mobile gameplay. 2. Matchmaking System Skill-Based Mat..."><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=0"><meta name="referrer" content="strict-origin-when-cross-origin"></head><body jsaction="u0pjoe:.CLIENT"><div><div class="docs-ml-promotion docs-ml-promotion-off-screen" role="alertdialog" aria-labelledby="docs-ml-promotion-aria-label" aria-hidden="true"><div id="docs-ml-promotion-aria-label" style="display:none;">Alert message displayed.</div><div><div class="docs-ml-promotion-header"><span class="docs-ml-promotion-app-icon-container" aria-hidden="true"><div class="docs-ml-icon docs-ml-promotion-app-icon"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36"><mask id="docs-mobileweb-promo-a" width="24" height="32" x="6" y="2" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#3186ff" d="M24.44 34H11.55c-1.68 0-2.52 0-3.18-.26a3.8 3.8 0 0 1-2.1-2.11C6 30.97 6 30.13 6 28.45V7.55c0-1.68 0-2.52.26-3.18a3.8 3.8 0 0 1 2.11-2.1C9.03 2 9.87 2 11.55 2h7.2l10.27 10.27c.32.32.47.47.59.65q.27.38.35.84c.04.21.04.43.04.88l-.01 13.8c0 1.68 0 2.53-.27 3.2a3.8 3.8 0 0 1-2.1 2.1c-.67.26-1.5.26-3.18.26"></path></mask><g mask="url(#docs-mobileweb-promo-a)"><path fill="#3186ff" d="M29.99 34H6V2h12.75L30 13.25z"></path><g filter="url(#docs-mobileweb-promo-b)"><path fill="url(#docs-mobileweb-promo-c)" d="M8.06 36.5h19.88V4.25H8.06z"></path></g></g><path fill="#76bbff" d="M29.06 12.31a2.8 2.8 0 0 0-1.68-.56h-6.23a2.4 2.4 0 0 1-2.4-2.4V2z"></path><rect width="12" height="2" x="12" y="21" fill="#fff" rx="1"></rect><rect width="9" height="2" x="12" y="26" fill="#fff" rx="1"></rect><defs><linearGradient id="docs-mobileweb-promo-c" x1="18" x2="10.24" y1="11.62" y2="32.63" gradientUnits="userSpaceOnUse"><stop offset=".33" stop-color="#3186ff"></stop><stop offset="1" stop-color="#a9a8ff"></stop></linearGradient><filter id="docs-mobileweb-promo-b" width="24.38" height="36.75" x="5.81" y="2" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_38733_8621" stdDeviation="1.13"></feGaussianBlur></filter></defs></svg></div></span><span class="docs-ml-promotion-text"><div class="docs-ml-promotion-text-heading">Edit with the Docs app</div><div class="docs-ml-promotion-text-body">Make tweaks, leave comments and share with others to edit at the same time.</div></span></div><div class="docs-ml-promotion-action-row"><span class="docs-ml-promotion-action-container"><span class="docs-ml-promotion-action-button-wrapper docs-ml-promotion-no-button-wrapper" role="button" tabindex="0"><span class="docs-ml-promotion-action-button docs-ml-promotion-no-button">NO, THANKS</span></span></span><span class="docs-ml-promotion-action-container"><span class="docs-ml-promotion-action-button-wrapper docs-ml-promotion-yes-button-wrapper" role="button" tabindex="0"><span class="docs-ml-promotion-action-button docs-ml-promotion-yes-button">USE THE APP</span></span></span></div></div></div></div><div id="docs-ml-header-id" class="docs-ml-header"><span class="docs-ml-header-item docs-ml-header-drive-link"><div id="docs-ml-header-drive-link-aria-label" style="display:none;">Go to Drive</div><a href="https://drive.google.com/u/0?usp=docs_web" aria-labelledby="docs-ml-header-drive-link-aria-label" role="button"><div class="docs-ml-header-icon-container"><div class="docs-ml-icon docs-ml-header-icon docs-ml-arrow-back-dir"><div class="docs-ml-img-container docs-ml-img docs-ml-arrow-back-icon"></div></div></div></a></span><span class="docs-ml-header-item docs-ml-header-document-title"><div class="docs-ml-header-document-title-text">Unlimited Football 27 - Multiplayer and Matchmaking</div></span><div id="docs-ml-header-edit-button-aria-label" style="display:none;">Edit</div><span class="docs-ml-header-item docs-ml-header-edit-button" aria-labelledby="docs-ml-header-edit-button-aria-label" role="button" tabindex="0"><div class="docs-ml-header-icon-container"><div class="docs-ml-icon docs-ml-header-icon"><div class="docs-ml-img-container docs-ml-img docs-ml-edit-icon"></div></div></div></span></div><div class="app-container"><div class="doc-container"><div class="doc"><div class="doc-content" style="background-color:#ffffff;max-width:451.4pt;padding:72pt 72pt 72pt 72pt"><h1 id="h.pxi6138ywi54" style="padding-top:20pt;margin:0;color:#000000;padding-left:0;font-size:20pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:20pt;font-family:&quot;Arial&quot;;font-style:normal">Unlimited Football 27: Multiplayer and Matchmaking Features</span></h1><h2 id="h.vzknxmi4ureo" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">1. Overview</span></h2><p style="padding:0;margin:0;color:#000000;font-size:11pt;font-family:&quot;Arial&quot;;line-height:1.15;orphans:2;widows:2;text-align:left"><span>This document outlines the core multiplayer and matchmaking architecture and feature set for </span><span style="font-style:italic">Unlimited Football 27</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">, designed for high-performance, low-latency competitive mobile gameplay.</span></p><h2 id="h.ih0pel6ai7af" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">2. Matchmaking System</span></h2><ul class="lst-kix_6g2q2s6j8ol6-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Skill-Based Matchmaking (SBMM):</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Matches players based on ranking points, division tier, and historical win/loss ratios.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Region-Based Server Selection:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Automatically routes connections to the lowest-latency regional server cluster (North America, Europe, Asia-Pacific, Latin America).</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Party System &amp; Squad Queue:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Allows friends to form squads (2v2 or 3v3 co-op modes) and queue together against balanced opposition.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Fast Match Queue:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Fallback mechanisms that slightly widen the skill bracket after 45 seconds to ensure short queue times without compromising connection stability.</span></li></ul><h2 id="h.vnfkmlr81loj" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">3. Multiplayer Modes</span></h2><ul class="lst-kix_ay47mp7kp6m-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Head-to-Head (1v1 Ranked):</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Competitive ladder matches with seasonal resets and exclusive rewards.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Casual Friendly Matches:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Unranked matches with custom rulesets (e.g., golden goal, extra time toggles) for playing with friends.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Co-op Clubs (Pro Clubs Style):</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Team up with community members to control individual positions on the pitch in synchronized online matches.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Tournament Mode:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Weekend knockout tournaments featuring multi-stage group qualifiers and bracket finals.</span></li></ul><h2 id="h.ddnz8zvj9fq1" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">4. Netcode &amp; Synchronization</span></h2><ul class="lst-kix_sbjhgvmqokf3-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Rollback &amp; Client-Side Prediction:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Optimizes responsiveness for touch controls and Bluetooth gamepads, minimizing apparent latency.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Disconnect &amp; Reconnection Handling:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Provides a 60-second grace period for disconnected players to rejoin an active match before forfeiting.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Anti-Cheat &amp; Fair Play:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Server-side validation for physics and match outcomes to prevent tampering.</span></li></ul><h1 id="h.e6hk27gl8cdx" style="padding-top:20pt;margin:0;color:#000000;padding-left:0;font-size:20pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:20pt;font-family:&quot;Arial&quot;;font-style:normal">Unlimited Football 27: First-Time User Experience (FTUE), Username Creation &amp; Profile Setup Flow</span></h1><h2 id="h.7u3f4addqs1n" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">1. Overview &amp; Objectives</span></h2><p style="padding:0;margin:0;color:#000000;font-size:11pt;font-family:&quot;Arial&quot;;line-height:1.15;orphans:2;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">The First-Time User Experience (FTUE) in Unlimited Football 27 is engineered to welcome new players with cinematic flair while minimizing friction between app launch and their first competitive kickoff or social lounge entry ("The Plaza").</span></p><p style="padding:0;margin:0;color:#000000;font-size:11pt;font-family:&quot;Arial&quot;;line-height:1.15;orphans:2;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">The primary goals of the profile setup flow are:</span></p><ul class="lst-kix_kczioz1lxcap-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Instant Identity &amp; Ownership: Allow players to claim their unique gamer tag / handle and establish their manager/player identity.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Club Foundation: Select their favorite starting club (from global licensed databases across Europe, Asia, Americas, Africa, and Australia) which dictates initial kit colors, stadium crest, and starter player loan items.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Hardware Calibration: Seamlessly calibrate graphics presets (60 FPS Ultra, Balanced, or Battery Saver) and control schemes (Classic 4-Button vs. Touch &amp; Swipe Gesture) based on device capabilities.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Social Onboarding: Link cross-platform friends and introduce players to "The Plaza" social hub.</span></li></ul><p style="padding:0;margin:0;color:#000000;font-size:11pt;font-family:&quot;Arial&quot;;line-height:1.15;orphans:2;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">---</span></p><h2 id="h.gcnq04cvudv" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">2. Step-by-Step FTUE Journey</span></h2><ol class="lst-kix_yq1im6k63g55-0 start" start="1" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">App Launch &amp; Splash Screen (Engine Init &amp; Shader Warmup)</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Cinematic Intro / Trailer (Licensed Anthems: "Wavin' Flag" / "Waka Waka")</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Step 1: Account Authentication &amp; Region Selection (Guest Login, Google Play Games, Apple ID, Email Link with automated ping optimization)</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Step 2: Unique Username &amp; Handle Creation (Real-time availability check, manager display name, and country flag selection)</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Step 3: Favorite Club &amp; Crest Selection (Browse global leagues, select starting club, preview starter kit and crest)</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Step 4: Manager &amp; Avatar Locker Room Setup (Face sculpt, skin tone, touchline outfit, signature goal celebrations, and emotes)</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Step 5: Hardware &amp; Control Calibration (Auto-detect device tier to suggest graphics presets, control scheme selection, and audio/commentary pack download)</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Step 6: Welcome Reward Pack &amp; First Match Prompt (Starter pack unlock with bronze players, silver star loan item, currency, and immediate routing choice)</span></li></ol><p style="padding:0;margin:0;color:#000000;font-size:11pt;font-family:&quot;Arial&quot;;line-height:1.15;orphans:2;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">---</span></p><h2 id="h.i9c88la91myt" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">3. Detailed Screen Specifications &amp; UI Modules</span></h2><h3 id="h.v7lt9wefvmvd" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">Step 2: Username Creation &amp; Handle Architecture</span></h3><ul class="lst-kix_h0pb2u799546-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Input Field: Max 16 characters, alphanumeric plus underscores and periods. Real-time profanity and availability filtering via backend microservice.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Handle Format: Generates a unique gamer handle used across Division Rivals leaderboards, Friend Lists, and social chat.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Country / Flag Attribution: Players select their nationality/region flag which appears beside their username in matchmaking lobbies and spectator feeds.</span></li></ul><h3 id="h.bislknsig1il" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">Step 3: Favorite Club &amp; Starter Pack Assignment</span></h3><ul class="lst-kix_jefsul1m3cbs-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Licensed Database Integration: Pulls directly from the global club database across Premier League, La Liga, Serie A, Saudi Pro League, and more.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Starter Kit &amp; Crest Vesting: Selecting a club immediately grants the player's account the permanent club crest, Home kit texture unlocks, and a temporary 10-match loan star player.</span></li></ul><h3 id="h.6vciry6taixe" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">Step 5: Hardware &amp; Control Calibration (Optimized for Mobile Diversity)</span></h3><ul class="lst-kix_4lfk9mqzfdl8-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Automatic Benchmark: On first boot, a quick GPU/CPU evaluation checks frame pacing and thermal headroom.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Default Presets:</span></li></ul><ul class="lst-kix_4lfk9mqzfdl8-1 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Entry-Level / Budget Devices: Defaults to Battery Saver / Low Spec (30 FPS) with simplified crowd density and dynamic resolution scaling.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Mid-to-High Tier Devices: Defaults to Balanced / High Performance (60 FPS) with advanced lighting and shadow mapping.</span></li></ul><ul class="lst-kix_4lfk9mqzfdl8-0" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Control Customization Preview: Interactive mini-drill allowing players to test passing and shooting with either the Classic Virtual Stick or Touch &amp; Swipe before locking in their preference.</span></li></ul><p style="padding:0;margin:0;color:#000000;font-size:11pt;font-family:&quot;Arial&quot;;line-height:1.15;orphans:2;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">---</span></p><h2 id="h.l5lv3jtlmyzp" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">4. Edge Cases, Error Handling &amp; Security</span></h2><ul class="lst-kix_l6ewjdxr7zn5-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Duplicate Usernames: If a desired handle is taken, the system instantly suggests 3 intelligent alternatives.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Offline / Disconnection Recovery: If internet drops during profile creation, progress is cached locally via SQLite/Room storage.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Profanity &amp; Trademark Protection: Automated regex + machine learning filter blocks offensive terms and impersonation.</span></li></ul><h2 id="h.gmzrsucoo9y6" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">Player-Facing Username Creation &amp; Global Handle Onboarding Flow (FTUE)</span></h2><p style="padding:0;margin:0;color:#000000;font-size:11pt;font-family:&quot;Arial&quot;;line-height:1.15;orphans:2;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">To ensure a seamless, engaging, and instantly social multiplayer experience in Unlimited Football 27, every player goes through a streamlined First Time User Experience (FTUE) onboarding flow that establishes a unique player handle and links their identity across global lobbies, Leaderboards, Division Rivals, and Club recruitments.</span></p><h3 id="h.r24or0qdjos7" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">1. Unique Player Handle Generation &amp; Search Indexing</span></h3><ul class="lst-kix_8xas2kvwamfu-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Handle Format &amp; Constraints:</span></li></ul><ul class="lst-kix_8xas2kvwamfu-1 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Standard Format: @Username#XXXX (e.g., @StrikerKing#0027, @BallerGogo#2026).</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Length &amp; Character Rules: 3 to 16 alphanumeric characters, supporting underscores (_) and periods (.). Automatically checked for profanity, restricted terms, and impersonation prefixes (e.g., Official, EA, Admin).</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Instant Uniqueness Verification: Real-time database lookup via Redis/PostgreSQL clustering ensures instant validation as the player types. If a handle is taken, dynamic suggestions are immediately offered (e.g., appending favorite club numbers or regional suffixes like @StrikerKing_KE).</span></li></ul><ul class="lst-kix_8xas2kvwamfu-0" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Global Searchability &amp; Indexing:</span></li></ul><ul class="lst-kix_8xas2kvwamfu-1 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Indexed in the global player directory upon onboarding completion.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Players are instantly searchable by friends, club recruiters, and opponents in "The Plaza" lobby and matchmaking screens using either their exact handle or Friend ID.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Privacy Toggles: Options for stealth mode (hiding from random search requests) while keeping cross-play party invites active for mutual friends.</span></li></ul><h3 id="h.gpnfzqwhdxb9" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">2. Onboarding Steps Breakdown (FTUE Flow)</span></h3><ol class="lst-kix_oc3p36qyc8jg-0 start" start="1" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Welcome &amp; Cinematic Intro: Introduction to Unlimited Football 27 and "The Grounds" social ecosystem.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Handle &amp; Profile Setup: Input preferred player handle, select region/timezone for optimal matchmaking ping, and set avatar preferences.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Favorite Club Affiliation: Select a favorite global club from the comprehensive database (e.g., Manchester United, Real Madrid, Al Nassr) to anchor team colors, Plaza banner displays, and starter fan loyalty rewards.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Hardware &amp; Control Calibration: Quick-select of control schemes (Classic Virtual Stick vs. Touch/Swipe Gesture) and performance graphics preset (Ultra 60 FPS vs. Battery Saver 30 FPS).</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Final Confirmation &amp; Reward Claim: Instant issuance of starter currency, cosmetic badge, and welcome pack.</span></li></ol><h3 id="h.91kkm9uenfyl" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">3. Edge Cases &amp; Offline Recovery Flow</span></h3><ul class="lst-kix_dd7v3kuu9ll5-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Network Disconnection / Timeout During Setup:</span></li></ul><ul class="lst-kix_dd7v3kuu9ll5-1 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Local Caching: If connection drops mid-onboarding, the chosen handle and preferences are securely cached locally in SQLite/Encrypted SharedPreferences.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Graceful Retry: Background retry queue attempts to register the handle upon reconnection without resetting user progress. If the handle was claimed offline by another user concurrently, a polite prompt offers an alternate handle option upon re-establishing connection.</span></li></ul><ul class="lst-kix_dd7v3kuu9ll5-0" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Skipped / Aborted Onboarding:</span></li></ul><ul class="lst-kix_dd7v3kuu9ll5-1 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Fallback Temporary ID: If a user force-closes the app during onboarding, a temporary guest handle (@GuestPlayer#XXXX) is auto-assigned, allowing instant access to offline Quick Match mode. The full handle creation prompt resurfaces upon returning to online modes or accessing Profile Settings.</span></li></ul><h2 id="h.iut392j1i838" style="padding-top:18pt;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">5. In-Game Economy: GP (Green Points / Game Points) Currency System</span></h2><h3 id="h.88b01d92phcc" style="padding-top:16pt;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">1. Overview &amp; Purpose</span></h3><ul class="lst-kix_g552y8n9muol-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">GP (Green Points):</span><span>&nbsp;The primary free-to-earn green coin currency in </span><span style="font-style:italic">Unlimited Football 27</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">, designed to reward gameplay engagement, match participation, seasonal achievements, and community milestones.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Economic Balance:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;GP acts as the primary liquidity driver for player progression, allowing users to acquire player cards, stadium customizations, kit designs, and training resources without mandatory premium spending.</span></li></ul><h3 id="h.pwsc9pyjc78l" style="padding-top:16pt;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">2. Earning Mechanisms (How Players Earn GP)</span></h3><ul class="lst-kix_z54qy56m5kaj-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Match Completion Rewards:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Earned after every completed Ranked, Casual, or Tournament match (win, draw, or loss), with bonuses for clean sheets, possession dominance, and fair play rating.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Daily &amp; Weekly Objectives:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Completing daily skill drills, login streaks, and weekly tactical challenges grants direct GP payouts.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Division Rivals &amp; Season Progression:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Reaching milestone tiers and promotion ranks in Division Rivals awards lump-sum GP bonuses at the end of each competitive season.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Recycling &amp; Quick Sell:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Excess duplicate player items, expired loan cards, and unwanted stadium cosmetics can be converted into GP.</span></li></ul><h3 id="h.pv8v16rofv7t" style="padding-top:16pt;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">3. GP Store &amp; Marketplace Utilization</span></h3><ul class="lst-kix_cw1yp8pe99u3-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Transfer Market &amp; Player Signings:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Use GP to bid on player cards in the global transfer market or purchase scout packages.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Customization &amp; Cosmetics Hub:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Purchase stadium themes, goal celebration pyrotechnics, custom football boots, and alternate club kit designs in the GP Store.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Training &amp; Development:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Spend GP to accelerate player skill training, contract renewals, and tactical formation unlocks.</span></li></ul><h3 id="h.swfhdstp8ly3" style="padding-top:16pt;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">4. Economy Security &amp; Anti-Exploit Measures</span></h3><ul class="lst-kix_eudwh3v7x90-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Server-Side Ledgers:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;All GP transactions, earnings, and store purchases are strictly validated and recorded on secure server-side databases (PostgreSQL/Redis cluster) to prevent client-side tampering or duplication exploits.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Transaction Caps &amp; Auditing:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Daily earning velocity caps and automated anomaly detection flags unusual GP farming patterns to maintain a healthy and balanced in-game economy.</span></li></ul><h2 id="h.4bp498s7io98" style="padding-top:18pt;margin:0;color:#000000;padding-left:0;font-size:16pt;padding-bottom:6pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:16pt;font-family:&quot;Arial&quot;;font-style:normal">6. Server-Side Validation, Anti-Cheat Architecture &amp; Cloud Verification</span></h2><p style="padding:0;margin:0;color:#000000;font-size:11pt;font-family:&quot;Arial&quot;;line-height:1.15;orphans:2;widows:2;text-align:left"><span>To protect competitive integrity, in-game economy stability, and fair play across iOS and Android devices, </span><span style="font-style:italic">Unlimited Football 27</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;enforces a zero-trust client security model where the mobile client acts purely as an input collector and state renderer.</span></p><h3 id="h.6e33ewm0kp3h" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">1. Authoritative Server-Side Match &amp; Physics Validation</span></h3><ul class="lst-kix_et4qn6jxynno-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Dedicated Authoritative Game Servers:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;All ranked, tournament, and co-op matches execute on cloud-hosted dedicated match servers running the deterministic 60 Hz match simulation engine. Clients transmit timestamped controller/touch input frames rather than positional coordinates or score updates.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Physics &amp; Telemetry Sanity Checks:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Server-side kinematics validators continuously verify player sprint velocity, ball trajectory/Magnus spin forces, stamina depletion curves, and shot power bounds against attribute caps. Out-of-bounds movement or impossible shot velocities are automatically rejected and corrected via authoritative state snapshots.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Cryptographically Signed Match Results:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Final scorelines, match statistics, possession metrics, and Fair Play ratings are computed exclusively on the match server, signed with ephemeral HMAC-SHA256 match session keys, and committed directly to the backend match-history microservice‚Äîeliminating client-submitted post-match result spoofing.</span></li></ul><h3 id="h.488ac59k60mi" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">2. Server-Side Currency &amp; Economy Validation (Zero-Trust Ledger)</span></h3><ul class="lst-kix_opadsf1i8bnm-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Authoritative Wallet &amp; Immutable Ledger:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Player balances for GP (Green Points) and premium currencies are stored exclusively in an ACID-compliant PostgreSQL ledger backed by Redis distributed locks, never trusted from local device storage or memory.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Idempotent Transaction Tokens:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Every currency earn event (match completion, objective claim, quick-sell) and spend action (Transfer Market bid, pack purchase, player upgrade) requires a server-issued, single-use idempotency nonce and server-side eligibility check before atomic balance mutation.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Receipt &amp; Store Verification:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;In-app purchases are validated server-to-server directly against Google Play Developer API and Apple App Store Server API signatures with replay-attack protection before crediting account entitlements.</span></li></ul><h3 id="h.1ow6itzh9kwj" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">3. Anti-Cheat Architecture &amp; Client-Side Modding Prevention</span></h3><ul class="lst-kix_uybs91guk2i5-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:700;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Binary Hardening &amp; Runtime Integrity:</span></li></ul><ul class="lst-kix_uybs91guk2i5-1 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Code Obfuscation &amp; Control-Flow Flattening:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Native C++/engine libraries and game logic are compiled with symbol stripping, string encryption, and control-flow flattening to resist static decompilation and APK/IPA repacking.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Anti-Tamper &amp; Memory Protection:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Runtime memory encryption, pointer obfuscation, and anti-debugging checks detect and terminate memory-editing tools (e.g., GameGuardian, Frida, Xposed, Magisk hooks) and speed-hack clock manipulation.</span></li></ul><ul class="lst-kix_uybs91guk2i5-0" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:700;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Hardware-Backed Device &amp; App Attestation:</span></li></ul><ul class="lst-kix_uybs91guk2i5-1 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Android:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Integrates Google Play Integrity API to verify genuine binary signatures, Play Store installation provenance, and hardware-backed bootloader/device integrity verdicts.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">iOS:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Integrates Apple App Attest and DeviceCheck to cryptographically attest unmodified app binaries and genuine hardware keys prior to granting ranked matchmaking or marketplace tokens.</span></li></ul><ul class="lst-kix_uybs91guk2i5-0" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Network Transport &amp; Replay Defense:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Mutual TLS (mTLS) with certificate pinning, per-session rotating payload encryption keys, and monotonic sequence numbers prevent packet sniffing, man-in-the-middle tampering, and packet replay attacks.</span></li></ul><h3 id="h.sz0d5axb86gq" style="padding-top:16pt;margin:0;color:#434343;padding-left:0;font-size:14pt;padding-bottom:4pt;line-height:1.15;page-break-after:avoid;font-family:&quot;Arial&quot;;orphans:2;widows:2;text-align:left;padding-right:0"><span style="color:#434343;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:14pt;font-family:&quot;Arial&quot;;font-style:normal">4. Cloud Verification, Behavioral Analytics &amp; Enforcement Pipeline</span></h3><ul class="lst-kix_nuerim50svy-0 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Asynchronous Match Replay Auditing:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;High-stakes Division Rivals (Elite tier) and Weekend Tournament matches archive compact input-stream replays in cloud object storage for automated headless re-simulation audits if anomaly thresholds trigger.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Machine-Learning Anomaly &amp; Mod Detection:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Cloud telemetry pipelines analyze win-rate spikes, unnatural input precision, disconnect/no-loss glitch patterns, and abnormal GP earning velocity in real time.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:36pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="color:#000000;font-weight:700;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">Graduated Automated Enforcement:</span></li></ul><ul class="lst-kix_nuerim50svy-1 start" style="padding:0;margin:0"><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Soft Flag &amp; Shadow Queue:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Suspicious accounts are isolated into dedicated review pools while cloud verification audits recent match logs.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Match Nullification &amp; Currency Clawback:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Invalidated match results and illicitly generated GP/items are automatically rolled back without penalizing legitimate opponents.</span></li><li style="padding:0;color:#000000;font-size:11pt;line-height:1.15;margin-right:0;margin-left:72pt;font-family:&quot;Arial&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left"><span style="font-weight:700">Account &amp; Hardware Bans:</span><span style="color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:11pt;font-family:&quot;Arial&quot;;font-style:normal">&nbsp;Confirmed client modding or repeated exploit abuse triggers progressive suspensions up to permanent account and hardware-identifier bans.</span></li></ul></div></div></div></div></body></html>
+------MultipartBoundary--icJwSlrSjClJVqFnaoKQk4Erc4zND9fMQjsfMZJ0d2----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-fb24b2c4-b1a0-49f1-941a-6849c9cb4e0d@mhtml.blink
+
+@charset "utf-8";
+
+.lst-kix_l6ewjdxr7zn5-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_l6ewjdxr7zn5-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_l6ewjdxr7zn5-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_6g2q2s6j8ol6-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_l6ewjdxr7zn5-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_l6ewjdxr7zn5-7 > li::before { content: "‚óã  "; }
+
+ol.lst-kix_yq1im6k63g55-2.start { counter-reset: lst-ctn-kix_yq1im6k63g55-2 0; }
+
+.lst-kix_oc3p36qyc8jg-7 > li { counter-increment: lst-ctn-kix_oc3p36qyc8jg-7 1; }
+
+.lst-kix_l6ewjdxr7zn5-5 > li::before { content: "‚ñ†  "; }
+
+ol.lst-kix_oc3p36qyc8jg-6.start { counter-reset: lst-ctn-kix_oc3p36qyc8jg-6 0; }
+
+.lst-kix_l6ewjdxr7zn5-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_l6ewjdxr7zn5-3 > li::before { content: "‚óè  "; }
+
+ol.lst-kix_oc3p36qyc8jg-1.start { counter-reset: lst-ctn-kix_oc3p36qyc8jg-1 0; }
+
+.lst-kix_yq1im6k63g55-7 > li { counter-increment: lst-ctn-kix_yq1im6k63g55-7 1; }
+
+.lst-kix_6g2q2s6j8ol6-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_6g2q2s6j8ol6-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_6g2q2s6j8ol6-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_6g2q2s6j8ol6-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_l6ewjdxr7zn5-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_6g2q2s6j8ol6-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_6g2q2s6j8ol6-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_6g2q2s6j8ol6-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_6g2q2s6j8ol6-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_kczioz1lxcap-7 > li::before { content: "‚óã  "; }
+
+ol.lst-kix_oc3p36qyc8jg-0 { list-style-type: none; }
+
+.lst-kix_kczioz1lxcap-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_kczioz1lxcap-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_kczioz1lxcap-3 > li::before { content: "‚óè  "; }
+
+ol.lst-kix_oc3p36qyc8jg-6 { list-style-type: none; }
+
+ol.lst-kix_oc3p36qyc8jg-5 { list-style-type: none; }
+
+ol.lst-kix_oc3p36qyc8jg-8 { list-style-type: none; }
+
+ol.lst-kix_oc3p36qyc8jg-7 { list-style-type: none; }
+
+ol.lst-kix_oc3p36qyc8jg-2 { list-style-type: none; }
+
+ol.lst-kix_oc3p36qyc8jg-1 { list-style-type: none; }
+
+.lst-kix_kczioz1lxcap-4 > li::before { content: "‚óã  "; }
+
+ol.lst-kix_oc3p36qyc8jg-4 { list-style-type: none; }
+
+ol.lst-kix_oc3p36qyc8jg-3 { list-style-type: none; }
+
+.lst-kix_kczioz1lxcap-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_kczioz1lxcap-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_kczioz1lxcap-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_opadsf1i8bnm-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_eudwh3v7x90-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_eudwh3v7x90-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_g552y8n9muol-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_g552y8n9muol-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_opadsf1i8bnm-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_opadsf1i8bnm-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_opadsf1i8bnm-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_eudwh3v7x90-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_eudwh3v7x90-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_eudwh3v7x90-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_g552y8n9muol-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_yq1im6k63g55-0 > li { counter-increment: lst-ctn-kix_yq1im6k63g55-0 1; }
+
+.lst-kix_oc3p36qyc8jg-1 > li::before { content: "" counter(lst-ctn-kix_oc3p36qyc8jg-1, lower-latin) ". "; }
+
+.lst-kix_g552y8n9muol-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_kczioz1lxcap-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_oc3p36qyc8jg-0 > li { counter-increment: lst-ctn-kix_oc3p36qyc8jg-0 1; }
+
+ul.lst-kix_et4qn6jxynno-3 { list-style-type: none; }
+
+ul.lst-kix_et4qn6jxynno-4 { list-style-type: none; }
+
+ul.lst-kix_et4qn6jxynno-1 { list-style-type: none; }
+
+ul.lst-kix_et4qn6jxynno-2 { list-style-type: none; }
+
+.lst-kix_oc3p36qyc8jg-3 > li::before { content: "" counter(lst-ctn-kix_oc3p36qyc8jg-3) ". "; }
+
+ul.lst-kix_et4qn6jxynno-7 { list-style-type: none; }
+
+ul.lst-kix_et4qn6jxynno-8 { list-style-type: none; }
+
+ul.lst-kix_et4qn6jxynno-5 { list-style-type: none; }
+
+ul.lst-kix_et4qn6jxynno-6 { list-style-type: none; }
+
+.lst-kix_oc3p36qyc8jg-5 > li::before { content: "" counter(lst-ctn-kix_oc3p36qyc8jg-5, lower-roman) ". "; }
+
+.lst-kix_oc3p36qyc8jg-7 > li::before { content: "" counter(lst-ctn-kix_oc3p36qyc8jg-7, lower-latin) ". "; }
+
+ul.lst-kix_et4qn6jxynno-0 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-0.start { counter-reset: lst-ctn-kix_yq1im6k63g55-0 0; }
+
+.lst-kix_4lfk9mqzfdl8-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_jefsul1m3cbs-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_jefsul1m3cbs-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_4lfk9mqzfdl8-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_4lfk9mqzfdl8-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_jefsul1m3cbs-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_jefsul1m3cbs-7 > li::before { content: "‚óã  "; }
+
+ol.lst-kix_yq1im6k63g55-4 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-3 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-6 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-5 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-0 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-2 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-1 { list-style-type: none; }
+
+.lst-kix_4lfk9mqzfdl8-1 > li::before { content: "‚óã  "; }
+
+ol.lst-kix_yq1im6k63g55-8 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-7 { list-style-type: none; }
+
+ul.lst-kix_sbjhgvmqokf3-8 { list-style-type: none; }
+
+ul.lst-kix_sbjhgvmqokf3-6 { list-style-type: none; }
+
+ul.lst-kix_sbjhgvmqokf3-7 { list-style-type: none; }
+
+ul.lst-kix_sbjhgvmqokf3-4 { list-style-type: none; }
+
+ul.lst-kix_sbjhgvmqokf3-5 { list-style-type: none; }
+
+ul.lst-kix_sbjhgvmqokf3-2 { list-style-type: none; }
+
+ul.lst-kix_sbjhgvmqokf3-3 { list-style-type: none; }
+
+ul.lst-kix_sbjhgvmqokf3-0 { list-style-type: none; }
+
+ul.lst-kix_sbjhgvmqokf3-1 { list-style-type: none; }
+
+.lst-kix_et4qn6jxynno-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_et4qn6jxynno-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_yq1im6k63g55-6 > li { counter-increment: lst-ctn-kix_yq1im6k63g55-6 1; }
+
+ul.lst-kix_ay47mp7kp6m-2 { list-style-type: none; }
+
+ul.lst-kix_ay47mp7kp6m-3 { list-style-type: none; }
+
+ul.lst-kix_ay47mp7kp6m-0 { list-style-type: none; }
+
+ul.lst-kix_ay47mp7kp6m-1 { list-style-type: none; }
+
+.lst-kix_dd7v3kuu9ll5-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_dd7v3kuu9ll5-8 > li::before { content: "‚ñ†  "; }
+
+ul.lst-kix_ay47mp7kp6m-6 { list-style-type: none; }
+
+ul.lst-kix_ay47mp7kp6m-7 { list-style-type: none; }
+
+ul.lst-kix_ay47mp7kp6m-4 { list-style-type: none; }
+
+ul.lst-kix_ay47mp7kp6m-5 { list-style-type: none; }
+
+.lst-kix_dd7v3kuu9ll5-5 > li::before { content: "‚ñ†  "; }
+
+ul.lst-kix_ay47mp7kp6m-8 { list-style-type: none; }
+
+ol.lst-kix_oc3p36qyc8jg-4.start { counter-reset: lst-ctn-kix_oc3p36qyc8jg-4 0; }
+
+.lst-kix_yq1im6k63g55-4 > li { counter-increment: lst-ctn-kix_yq1im6k63g55-4 1; }
+
+.lst-kix_yq1im6k63g55-2 > li { counter-increment: lst-ctn-kix_yq1im6k63g55-2 1; }
+
+.lst-kix_oc3p36qyc8jg-4 > li { counter-increment: lst-ctn-kix_oc3p36qyc8jg-4 1; }
+
+.lst-kix_dd7v3kuu9ll5-0 > li::before { content: "‚óè  "; }
+
+ol.lst-kix_oc3p36qyc8jg-3.start { counter-reset: lst-ctn-kix_oc3p36qyc8jg-3 0; }
+
+.lst-kix_dd7v3kuu9ll5-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_opadsf1i8bnm-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_eudwh3v7x90-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_eudwh3v7x90-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_oc3p36qyc8jg-2 > li { counter-increment: lst-ctn-kix_oc3p36qyc8jg-2 1; }
+
+.lst-kix_oc3p36qyc8jg-8 > li::before { content: "" counter(lst-ctn-kix_oc3p36qyc8jg-8, lower-roman) ". "; }
+
+.lst-kix_uybs91guk2i5-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_sbjhgvmqokf3-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_opadsf1i8bnm-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_g552y8n9muol-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_g552y8n9muol-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_h0pb2u799546-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_oc3p36qyc8jg-0 > li::before { content: "" counter(lst-ctn-kix_oc3p36qyc8jg-0) ". "; }
+
+.lst-kix_opadsf1i8bnm-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_g552y8n9muol-4 > li::before { content: "‚óã  "; }
+
+ul.lst-kix_eudwh3v7x90-6 { list-style-type: none; }
+
+ul.lst-kix_eudwh3v7x90-5 { list-style-type: none; }
+
+.lst-kix_h0pb2u799546-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_yq1im6k63g55-6 > li::before { content: "" counter(lst-ctn-kix_yq1im6k63g55-6) ". "; }
+
+ul.lst-kix_eudwh3v7x90-8 { list-style-type: none; }
+
+ul.lst-kix_eudwh3v7x90-7 { list-style-type: none; }
+
+.lst-kix_8xas2kvwamfu-8 > li::before { content: "‚ñ†  "; }
+
+ul.lst-kix_eudwh3v7x90-2 { list-style-type: none; }
+
+ul.lst-kix_eudwh3v7x90-1 { list-style-type: none; }
+
+ul.lst-kix_eudwh3v7x90-4 { list-style-type: none; }
+
+ul.lst-kix_eudwh3v7x90-3 { list-style-type: none; }
+
+.lst-kix_h0pb2u799546-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_yq1im6k63g55-2 > li::before { content: "" counter(lst-ctn-kix_yq1im6k63g55-2, lower-roman) ". "; }
+
+ul.lst-kix_eudwh3v7x90-0 { list-style-type: none; }
+
+.lst-kix_8xas2kvwamfu-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_8xas2kvwamfu-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_oc3p36qyc8jg-4 > li::before { content: "" counter(lst-ctn-kix_oc3p36qyc8jg-4, lower-latin) ". "; }
+
+.lst-kix_4lfk9mqzfdl8-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_ay47mp7kp6m-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_jefsul1m3cbs-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_jefsul1m3cbs-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_4lfk9mqzfdl8-4 > li::before { content: "‚óã  "; }
+
+ol.lst-kix_oc3p36qyc8jg-0.start { counter-reset: lst-ctn-kix_oc3p36qyc8jg-0 0; }
+
+.lst-kix_nuerim50svy-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_4lfk9mqzfdl8-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_nuerim50svy-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_cw1yp8pe99u3-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_et4qn6jxynno-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_cw1yp8pe99u3-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_ay47mp7kp6m-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_sbjhgvmqokf3-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_uybs91guk2i5-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_yq1im6k63g55-5 > li { counter-increment: lst-ctn-kix_yq1im6k63g55-5 1; }
+
+.lst-kix_z54qy56m5kaj-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_z54qy56m5kaj-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_z54qy56m5kaj-8 > li::before { content: "‚ñ†  "; }
+
+ol.lst-kix_oc3p36qyc8jg-7.start { counter-reset: lst-ctn-kix_oc3p36qyc8jg-7 0; }
+
+.lst-kix_z54qy56m5kaj-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_z54qy56m5kaj-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_z54qy56m5kaj-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_z54qy56m5kaj-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_z54qy56m5kaj-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_z54qy56m5kaj-0 > li::before { content: "‚óè  "; }
+
+ul.lst-kix_4lfk9mqzfdl8-7 { list-style-type: none; }
+
+ul.lst-kix_4lfk9mqzfdl8-8 { list-style-type: none; }
+
+ul.lst-kix_4lfk9mqzfdl8-5 { list-style-type: none; }
+
+ul.lst-kix_4lfk9mqzfdl8-6 { list-style-type: none; }
+
+ul.lst-kix_l6ewjdxr7zn5-5 { list-style-type: none; }
+
+ul.lst-kix_4lfk9mqzfdl8-3 { list-style-type: none; }
+
+ul.lst-kix_l6ewjdxr7zn5-6 { list-style-type: none; }
+
+ul.lst-kix_4lfk9mqzfdl8-4 { list-style-type: none; }
+
+ul.lst-kix_l6ewjdxr7zn5-3 { list-style-type: none; }
+
+ul.lst-kix_4lfk9mqzfdl8-1 { list-style-type: none; }
+
+ul.lst-kix_l6ewjdxr7zn5-4 { list-style-type: none; }
+
+ul.lst-kix_4lfk9mqzfdl8-2 { list-style-type: none; }
+
+ul.lst-kix_l6ewjdxr7zn5-1 { list-style-type: none; }
+
+ul.lst-kix_l6ewjdxr7zn5-2 { list-style-type: none; }
+
+ul.lst-kix_4lfk9mqzfdl8-0 { list-style-type: none; }
+
+ul.lst-kix_l6ewjdxr7zn5-0 { list-style-type: none; }
+
+ul.lst-kix_8xas2kvwamfu-0 { list-style-type: none; }
+
+ul.lst-kix_8xas2kvwamfu-1 { list-style-type: none; }
+
+ul.lst-kix_8xas2kvwamfu-6 { list-style-type: none; }
+
+ul.lst-kix_8xas2kvwamfu-7 { list-style-type: none; }
+
+ul.lst-kix_8xas2kvwamfu-8 { list-style-type: none; }
+
+ul.lst-kix_8xas2kvwamfu-2 { list-style-type: none; }
+
+ul.lst-kix_8xas2kvwamfu-3 { list-style-type: none; }
+
+ul.lst-kix_8xas2kvwamfu-4 { list-style-type: none; }
+
+ol.lst-kix_oc3p36qyc8jg-2.start { counter-reset: lst-ctn-kix_oc3p36qyc8jg-2 0; }
+
+ul.lst-kix_8xas2kvwamfu-5 { list-style-type: none; }
+
+.lst-kix_sbjhgvmqokf3-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_uybs91guk2i5-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_sbjhgvmqokf3-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_sbjhgvmqokf3-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_uybs91guk2i5-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_uybs91guk2i5-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_uybs91guk2i5-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_sbjhgvmqokf3-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_sbjhgvmqokf3-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_h0pb2u799546-7 > li::before { content: "‚óã  "; }
+
+ul.lst-kix_l6ewjdxr7zn5-7 { list-style-type: none; }
+
+ul.lst-kix_l6ewjdxr7zn5-8 { list-style-type: none; }
+
+.lst-kix_h0pb2u799546-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_yq1im6k63g55-5 > li::before { content: "" counter(lst-ctn-kix_yq1im6k63g55-5, lower-roman) ". "; }
+
+.lst-kix_yq1im6k63g55-1 > li { counter-increment: lst-ctn-kix_yq1im6k63g55-1 1; }
+
+.lst-kix_h0pb2u799546-3 > li::before { content: "‚óè  "; }
+
+ol.lst-kix_yq1im6k63g55-3.start { counter-reset: lst-ctn-kix_yq1im6k63g55-3 0; }
+
+.lst-kix_8xas2kvwamfu-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_h0pb2u799546-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_yq1im6k63g55-1 > li::before { content: "" counter(lst-ctn-kix_yq1im6k63g55-1, lower-latin) ". "; }
+
+.lst-kix_yq1im6k63g55-3 > li::before { content: "" counter(lst-ctn-kix_yq1im6k63g55-3) ". "; }
+
+.lst-kix_8xas2kvwamfu-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_8xas2kvwamfu-3 > li::before { content: "‚óè  "; }
+
+.lst-kix_yq1im6k63g55-7 > li::before { content: "" counter(lst-ctn-kix_yq1im6k63g55-7, lower-latin) ". "; }
+
+.lst-kix_8xas2kvwamfu-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_ay47mp7kp6m-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_nuerim50svy-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_ay47mp7kp6m-6 > li::before { content: "‚óè  "; }
+
+ul.lst-kix_g552y8n9muol-8 { list-style-type: none; }
+
+ul.lst-kix_g552y8n9muol-7 { list-style-type: none; }
+
+.lst-kix_nuerim50svy-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_oc3p36qyc8jg-5 > li { counter-increment: lst-ctn-kix_oc3p36qyc8jg-5 1; }
+
+.lst-kix_nuerim50svy-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_ay47mp7kp6m-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_nuerim50svy-2 > li::before { content: "‚ñ†  "; }
+
+ul.lst-kix_kczioz1lxcap-5 { list-style-type: none; }
+
+.lst-kix_cw1yp8pe99u3-0 > li::before { content: "‚óè  "; }
+
+ul.lst-kix_kczioz1lxcap-4 { list-style-type: none; }
+
+ul.lst-kix_kczioz1lxcap-3 { list-style-type: none; }
+
+ul.lst-kix_uybs91guk2i5-7 { list-style-type: none; }
+
+ul.lst-kix_kczioz1lxcap-2 { list-style-type: none; }
+
+ul.lst-kix_uybs91guk2i5-8 { list-style-type: none; }
+
+ul.lst-kix_uybs91guk2i5-5 { list-style-type: none; }
+
+.lst-kix_cw1yp8pe99u3-2 > li::before { content: "‚ñ†  "; }
+
+ul.lst-kix_kczioz1lxcap-8 { list-style-type: none; }
+
+ul.lst-kix_uybs91guk2i5-6 { list-style-type: none; }
+
+ul.lst-kix_kczioz1lxcap-7 { list-style-type: none; }
+
+ul.lst-kix_uybs91guk2i5-3 { list-style-type: none; }
+
+ul.lst-kix_kczioz1lxcap-6 { list-style-type: none; }
+
+ul.lst-kix_uybs91guk2i5-4 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-1.start { counter-reset: lst-ctn-kix_yq1im6k63g55-1 0; }
+
+ul.lst-kix_kczioz1lxcap-1 { list-style-type: none; }
+
+ul.lst-kix_kczioz1lxcap-0 { list-style-type: none; }
+
+.lst-kix_et4qn6jxynno-4 > li::before { content: "‚óã  "; }
+
+.lst-kix_cw1yp8pe99u3-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_nuerim50svy-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_ay47mp7kp6m-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_cw1yp8pe99u3-6 > li::before { content: "‚óè  "; }
+
+ol.lst-kix_oc3p36qyc8jg-5.start { counter-reset: lst-ctn-kix_oc3p36qyc8jg-5 0; }
+
+.lst-kix_ay47mp7kp6m-4 > li::before { content: "‚óã  "; }
+
+ul.lst-kix_uybs91guk2i5-1 { list-style-type: none; }
+
+.lst-kix_et4qn6jxynno-0 > li::before { content: "‚óè  "; }
+
+ul.lst-kix_g552y8n9muol-6 { list-style-type: none; }
+
+.lst-kix_cw1yp8pe99u3-4 > li::before { content: "‚óã  "; }
+
+ul.lst-kix_uybs91guk2i5-2 { list-style-type: none; }
+
+ul.lst-kix_g552y8n9muol-5 { list-style-type: none; }
+
+ul.lst-kix_g552y8n9muol-4 { list-style-type: none; }
+
+ul.lst-kix_uybs91guk2i5-0 { list-style-type: none; }
+
+ul.lst-kix_g552y8n9muol-3 { list-style-type: none; }
+
+.lst-kix_uybs91guk2i5-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_et4qn6jxynno-2 > li::before { content: "‚ñ†  "; }
+
+ul.lst-kix_g552y8n9muol-2 { list-style-type: none; }
+
+ul.lst-kix_g552y8n9muol-1 { list-style-type: none; }
+
+ul.lst-kix_g552y8n9muol-0 { list-style-type: none; }
+
+ul.lst-kix_jefsul1m3cbs-5 { list-style-type: none; }
+
+ul.lst-kix_jefsul1m3cbs-6 { list-style-type: none; }
+
+ul.lst-kix_jefsul1m3cbs-7 { list-style-type: none; }
+
+ul.lst-kix_jefsul1m3cbs-8 { list-style-type: none; }
+
+.lst-kix_oc3p36qyc8jg-8 > li { counter-increment: lst-ctn-kix_oc3p36qyc8jg-8 1; }
+
+.lst-kix_et4qn6jxynno-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_dd7v3kuu9ll5-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_dd7v3kuu9ll5-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_oc3p36qyc8jg-6 > li { counter-increment: lst-ctn-kix_oc3p36qyc8jg-6 1; }
+
+.lst-kix_yq1im6k63g55-8 > li { counter-increment: lst-ctn-kix_yq1im6k63g55-8 1; }
+
+.lst-kix_dd7v3kuu9ll5-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_dd7v3kuu9ll5-3 > li::before { content: "‚óè  "; }
+
+ol.lst-kix_yq1im6k63g55-4.start { counter-reset: lst-ctn-kix_yq1im6k63g55-4 0; }
+
+ul.lst-kix_6g2q2s6j8ol6-8 { list-style-type: none; }
+
+ul.lst-kix_6g2q2s6j8ol6-7 { list-style-type: none; }
+
+ul.lst-kix_6g2q2s6j8ol6-4 { list-style-type: none; }
+
+ol.lst-kix_oc3p36qyc8jg-8.start { counter-reset: lst-ctn-kix_oc3p36qyc8jg-8 0; }
+
+ul.lst-kix_nuerim50svy-8 { list-style-type: none; }
+
+ul.lst-kix_6g2q2s6j8ol6-3 { list-style-type: none; }
+
+ul.lst-kix_6g2q2s6j8ol6-6 { list-style-type: none; }
+
+ul.lst-kix_nuerim50svy-6 { list-style-type: none; }
+
+ul.lst-kix_6g2q2s6j8ol6-5 { list-style-type: none; }
+
+ul.lst-kix_nuerim50svy-7 { list-style-type: none; }
+
+ul.lst-kix_6g2q2s6j8ol6-0 { list-style-type: none; }
+
+ul.lst-kix_z54qy56m5kaj-4 { list-style-type: none; }
+
+ul.lst-kix_z54qy56m5kaj-3 { list-style-type: none; }
+
+ul.lst-kix_6g2q2s6j8ol6-2 { list-style-type: none; }
+
+ul.lst-kix_z54qy56m5kaj-6 { list-style-type: none; }
+
+ul.lst-kix_6g2q2s6j8ol6-1 { list-style-type: none; }
+
+ul.lst-kix_z54qy56m5kaj-5 { list-style-type: none; }
+
+ul.lst-kix_z54qy56m5kaj-0 { list-style-type: none; }
+
+ul.lst-kix_z54qy56m5kaj-2 { list-style-type: none; }
+
+ul.lst-kix_z54qy56m5kaj-1 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-5.start { counter-reset: lst-ctn-kix_yq1im6k63g55-5 0; }
+
+ul.lst-kix_dd7v3kuu9ll5-7 { list-style-type: none; }
+
+ul.lst-kix_z54qy56m5kaj-8 { list-style-type: none; }
+
+ul.lst-kix_dd7v3kuu9ll5-6 { list-style-type: none; }
+
+ul.lst-kix_z54qy56m5kaj-7 { list-style-type: none; }
+
+.lst-kix_opadsf1i8bnm-1 > li::before { content: "‚óã  "; }
+
+ul.lst-kix_dd7v3kuu9ll5-8 { list-style-type: none; }
+
+ul.lst-kix_dd7v3kuu9ll5-3 { list-style-type: none; }
+
+ul.lst-kix_jefsul1m3cbs-1 { list-style-type: none; }
+
+ul.lst-kix_nuerim50svy-4 { list-style-type: none; }
+
+ul.lst-kix_dd7v3kuu9ll5-2 { list-style-type: none; }
+
+ul.lst-kix_jefsul1m3cbs-2 { list-style-type: none; }
+
+ul.lst-kix_nuerim50svy-5 { list-style-type: none; }
+
+ul.lst-kix_dd7v3kuu9ll5-5 { list-style-type: none; }
+
+ul.lst-kix_jefsul1m3cbs-3 { list-style-type: none; }
+
+ul.lst-kix_nuerim50svy-2 { list-style-type: none; }
+
+ul.lst-kix_dd7v3kuu9ll5-4 { list-style-type: none; }
+
+ul.lst-kix_jefsul1m3cbs-4 { list-style-type: none; }
+
+ul.lst-kix_nuerim50svy-3 { list-style-type: none; }
+
+ul.lst-kix_nuerim50svy-0 { list-style-type: none; }
+
+ul.lst-kix_nuerim50svy-1 { list-style-type: none; }
+
+ul.lst-kix_dd7v3kuu9ll5-1 { list-style-type: none; }
+
+ul.lst-kix_dd7v3kuu9ll5-0 { list-style-type: none; }
+
+ul.lst-kix_jefsul1m3cbs-0 { list-style-type: none; }
+
+.lst-kix_eudwh3v7x90-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_sbjhgvmqokf3-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_opadsf1i8bnm-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_uybs91guk2i5-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_uybs91guk2i5-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_g552y8n9muol-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_g552y8n9muol-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_eudwh3v7x90-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_sbjhgvmqokf3-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_oc3p36qyc8jg-1 > li { counter-increment: lst-ctn-kix_oc3p36qyc8jg-1 1; }
+
+.lst-kix_yq1im6k63g55-4 > li::before { content: "" counter(lst-ctn-kix_yq1im6k63g55-4, lower-latin) ". "; }
+
+.lst-kix_yq1im6k63g55-8 > li::before { content: "" counter(lst-ctn-kix_yq1im6k63g55-8, lower-roman) ". "; }
+
+.lst-kix_oc3p36qyc8jg-3 > li { counter-increment: lst-ctn-kix_oc3p36qyc8jg-3 1; }
+
+ol.lst-kix_yq1im6k63g55-6.start { counter-reset: lst-ctn-kix_yq1im6k63g55-6 0; }
+
+.lst-kix_8xas2kvwamfu-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_h0pb2u799546-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_oc3p36qyc8jg-2 > li::before { content: "" counter(lst-ctn-kix_oc3p36qyc8jg-2, lower-roman) ". "; }
+
+.lst-kix_8xas2kvwamfu-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_h0pb2u799546-2 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_oc3p36qyc8jg-6 > li::before { content: "" counter(lst-ctn-kix_oc3p36qyc8jg-6) ". "; }
+
+.lst-kix_4lfk9mqzfdl8-6 > li::before { content: "‚óè  "; }
+
+.lst-kix_nuerim50svy-3 > li::before { content: "‚óè  "; }
+
+ol.lst-kix_yq1im6k63g55-7.start { counter-reset: lst-ctn-kix_yq1im6k63g55-7 0; }
+
+.lst-kix_jefsul1m3cbs-0 > li::before { content: "‚óè  "; }
+
+.lst-kix_jefsul1m3cbs-8 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_yq1im6k63g55-3 > li { counter-increment: lst-ctn-kix_yq1im6k63g55-3 1; }
+
+.lst-kix_yq1im6k63g55-0 > li::before { content: "" counter(lst-ctn-kix_yq1im6k63g55-0) ". "; }
+
+ul.lst-kix_h0pb2u799546-6 { list-style-type: none; }
+
+.lst-kix_4lfk9mqzfdl8-2 > li::before { content: "‚ñ†  "; }
+
+ul.lst-kix_h0pb2u799546-7 { list-style-type: none; }
+
+ul.lst-kix_h0pb2u799546-4 { list-style-type: none; }
+
+ul.lst-kix_h0pb2u799546-5 { list-style-type: none; }
+
+ul.lst-kix_h0pb2u799546-8 { list-style-type: none; }
+
+.lst-kix_jefsul1m3cbs-4 > li::before { content: "‚óã  "; }
+
+ul.lst-kix_cw1yp8pe99u3-0 { list-style-type: none; }
+
+ol.lst-kix_yq1im6k63g55-8.start { counter-reset: lst-ctn-kix_yq1im6k63g55-8 0; }
+
+ul.lst-kix_cw1yp8pe99u3-1 { list-style-type: none; }
+
+ul.lst-kix_opadsf1i8bnm-0 { list-style-type: none; }
+
+ul.lst-kix_h0pb2u799546-2 { list-style-type: none; }
+
+.lst-kix_cw1yp8pe99u3-3 > li::before { content: "‚óè  "; }
+
+ul.lst-kix_h0pb2u799546-3 { list-style-type: none; }
+
+ul.lst-kix_h0pb2u799546-0 { list-style-type: none; }
+
+ul.lst-kix_h0pb2u799546-1 { list-style-type: none; }
+
+ul.lst-kix_cw1yp8pe99u3-8 { list-style-type: none; }
+
+ul.lst-kix_opadsf1i8bnm-6 { list-style-type: none; }
+
+ul.lst-kix_opadsf1i8bnm-5 { list-style-type: none; }
+
+ul.lst-kix_cw1yp8pe99u3-6 { list-style-type: none; }
+
+ul.lst-kix_opadsf1i8bnm-8 { list-style-type: none; }
+
+ul.lst-kix_cw1yp8pe99u3-7 { list-style-type: none; }
+
+ul.lst-kix_opadsf1i8bnm-7 { list-style-type: none; }
+
+ul.lst-kix_cw1yp8pe99u3-4 { list-style-type: none; }
+
+ul.lst-kix_opadsf1i8bnm-2 { list-style-type: none; }
+
+ul.lst-kix_cw1yp8pe99u3-5 { list-style-type: none; }
+
+ul.lst-kix_opadsf1i8bnm-1 { list-style-type: none; }
+
+ul.lst-kix_cw1yp8pe99u3-2 { list-style-type: none; }
+
+ul.lst-kix_opadsf1i8bnm-4 { list-style-type: none; }
+
+ul.lst-kix_cw1yp8pe99u3-3 { list-style-type: none; }
+
+ul.lst-kix_opadsf1i8bnm-3 { list-style-type: none; }
+
+.lst-kix_ay47mp7kp6m-1 > li::before { content: "‚óã  "; }
+
+.lst-kix_et4qn6jxynno-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_cw1yp8pe99u3-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_nuerim50svy-7 > li::before { content: "‚óã  "; }
+
+.lst-kix_ay47mp7kp6m-5 > li::before { content: "‚ñ†  "; }
+
+.lst-kix_et4qn6jxynno-1 > li::before { content: "‚óã  "; }
+------MultipartBoundary--icJwSlrSjClJVqFnaoKQk4Erc4zND9fMQjsfMZJ0d2----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://ssl.gstatic.com/docs/common/mobileweb_sprite1.png
+
+âPNG
+
+   IHDR   $   ú   ô	Ä  	UIDAThﬁÌ[[lW˛ŒôŸõ«nù∏8Ik'm\ö*V“EBj∏51/T¢5⁄P•†ZÂ&—áJ·	Ñ*cÇh§ ‹ÄÄBõÚ¬Â)I+îìÊ!†ÜÑXNH”brÒ:ÔÆwÊ¸<ÏmvvŒÃ9«ìx#ˆè6û=s˚Êˇ˛ˇ?Á|{h2ca;á~ˇΩ˛i7◊GBTèDTŸvI‘∂ßzﬁ∆ˆèl ≈
+hÛÔæΩ„b~f Ñ“Ωâ*[•∂
+>*>ªzÀÖ€¶ªzû,Ë‚≤Û3?0u˙≤∂%K/›ö=±sl,  ùÔòXGf—™‰⁄éÍÇí"™ÅÒ“‘∑UË
+≤L*›üπ∑˝∞(9 œ?/ò(áëœ•…db}€ΩÌáTAq(‹¿& c~≥ˆ@ÚûÃ∏
+(Æ$LáDÉ«“©Ù:ª?slxt4eHY˝'L];ˇòöé©tzMÁ∆Œ…Ìc;•û≤#)Û˘ ä>b¿¡s«{SSËL.#Ç®T<∆@†ÂóS˘c Ó“$ÿTæ±À	«ù)Ï9∞ú0*e,•öOk¥=DíDAiÔ?ñ3àÃb‡é'_	 OåP&˜^`–W⁄XÈ?—nÅf0«[◊ò> 2†P_"cÅÂ‡T¸dà"©$ç`i6' WjîE≈íF≠	V*4Æ†  ‡ì+7I˚æ œÓ;Ûf˝ı,òRlﬂxL´◊ﬂwÊMœ√ï=f13 dt˝b‚ ˆûzΩ˙˝ÖM€ ﬂ©Í°Ì}b˚Í-ç`"@õ2 ò)Êq.w©JQ¡- ﬁôΩX=Ór1/c‘aOÚÃ⁄≠xfÌ÷ÜˆÔ
+x Ωû≠”èUÏÁßbÔƒ¡Í˛ë˚ü¯˙¯Xıº'Wo¡}ÜfÂºÎPÂb3≈\=~ *«»kULi_±·˛mÓﬂ÷pÏIe≤Îå=$∑Ωß‡•S5 ~∏È ÄØçˇ¨zÃÁ≤ÃS0McHˆ§^ ‡°Ï‹Ï≈Z&:9≠	¡¸([ª√k∑5¥ü|¯«°±8Ø¥ó=ÀÆ˛I¯$;©=®e?:˛áHoFy≈,ÀF≤XQcC°7 aóñNÉÑ#≤Q3ZøGH:ß£˙È9—%m@	ÿ√äƒ¶™è8ÙU#¡™˚'èı⁄ñ’KÇòN‡{≈´∫vF¬±01ÛïﬂúFÀÆá∆¯¸ØÛ˝”≥N,PcºT^ñ>z_€˛°Õ<^çÒKªØÓ»òGcÙ§5yõÍ€â›g_∏”IˆÚ¯4∆È9f¶1·÷≈|ÈY˚⁄â±±…¯4FFÛ”ó,N≠¢ï›GuA)jåUX°õ…d˝º˜ˆ√:†î´∫õí∫8A$lkΩµÍ∂C™†¢5∆ 0‘'Ö µSˆ [Ÿ=Æä+	Ñ√ç≠âtbù≥bŸ±——ìfcPg%„˚˛ØwÊì°-ì\c≠Ìô‹‚)m¡*
+¿Ò÷È"Œ˝Á<⁄”%i™∫è1 l˘ïB Dc™1ñµ(‚ﬁÀ/¬ôÛ3s˘íbÊŒôâ∆4 „ C≤£≈kW!úBUÙde•6Vçú‚—√ $∑£ò∑ ú9•iæ˙òö¬ÎMX\Ÿ©\∆AN1BaÛ©>ï˛ŸO¶ \'¥;2£LVá(\ïÂv" ]LeÉŸ6 \ƒñeø| ’ÍıávÛ∆$`ñ©`’hØΩ≈’ Ç)Ã…ÙgÆºzÑEN©2’Ëˇå≥ÏW_V£¨nh∑ß∆ÿh˚ép…~`·µ*û,#ºrDvÏN¬jU,b√ÀO-a‚—-≠ß∂S‘T?õ¢®ÎÃ+®%ˆ ﬂòqw2Øíù˘Ú”—Yˆ»ãñ<÷#jëe\˝(‹É±Pˆ€ TºbC§1ˇBD¨P1§<É&Õ è∏x»‹ûeUßGçcH∂‡¿@cd≈¬p√Õ	c#ê†‘g≈93çÒ#;≥Ω∞ù^K@Kct$„ ¨π‘ƒÎﬂø••1∂¨©Ì Æi0yOÜÔZh@œî§ëÖÚÃ„ÂÌÁ}Ä..M.Ä'|†f|ÏFÇÙ≈å‘s∆ÍÒMìÃÇ–¥ÌfìkÅi0[o&0ø—È›T`–l` Û–B'ö
+LÀZfb°S‰¸·¡~ß8›«XÌ'7"œÍlÔ∂[S÷⁄“ﬁœ7èƒªˆ„ÍÅı;ò3µßA6 ˇØ˘ıÌÇÄƒ˚øx·ﬂgWÙ‹5¯l|k?X·øFk?H <≥tÈÌwº{‚@».⁄Ä`Qg§∫bÈdÁ™ÅMÏ®.(]#·£%@ëËm©TˇÜ¨√ì† ˘¡DÆpÙy*±æÎÉâC™û‚—AA`¢÷À¯ËKÅÅ˚Ÿ∏äß∏ê0A+>Ö”p^[:πnŸ∆‚±?éßb†,
+LÌ/c@·“±¿+&3ã÷lﬁíû<0∂]Í)·úÇøKhd œˇ¶ŒVWmI7+Ìc\,øª˚≤˛⁄)êê¨ï<d[.“Ù6f≥NÆ¥•≤‚ì	ÁXc‡!˘M£⁄‚ O$∫ÄπÀÄ[`uûa/+{ÉBºVæ)+ıKÈBÒAôJBÜ˝<Eˇµ€néPJ>„Á›ÆP*?Z/0«p≈πu|‘æ¨≤UB)Å]˘+ê˝Kç∆î 8s„Úƒ›?¨åZó+r`áÔ¨ªûe√M≤‘∂2ÍCû©ˇy∏|MfS&9—ΩÊÃÑüi/¨%⁄ù≥fPó'ΩªÏÏ«’Ω¬µÚ[=ﬂå»¬X≤Ã?VÚ/$ 5Íc•,àb1ùØáÍﬁHàÍB¬ˆSÃÔó»øˆEΩª°ÿ+5@Ô{
+Ë˛4(‰≤:Ω¶]©<«€A…vùìî„RcƒX˛àº˙,T‰"˙ª*5?˛9P˚µæLFÿÃ!≠…Äe,˚Xˆçx#ÚÃ—ıf(∂iíuæ—uÈ:dô˙@No¶.6≤°Ûµ¿yv-u5à‰BÌáS‡√7§± ∫E√˜À≤Ø¶zÙÇ≈≥ˆÉÑ+l`‚ñœ‡tK+lYÀ$ˆùÚßi¿Ä"Ä{ö	Ãßö	Ã#-00è6ßô¿ò~Êe7ây)jÅjÅ˙ u›:W[  o∑Fb-kV˚ù`ac%`    IENDÆB`Ç
+------MultipartBoundary--icJwSlrSjClJVqFnaoKQk4Erc4zND9fMQjsfMZJ0d2----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://fonts.googleapis.com/css?family=Google+Sans
+
+@charset "utf-8";
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlgpynAESo4b4o.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl1pynAESo4b4o.woff2") format("woff2"); unicode-range: U+308, U+530-58F, U+2010, U+2024, U+25CC, U+FB13-FB17; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl3pynAESo4b4o.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+980-9FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlKpynAESo4b4o.woff2") format("woff2"); unicode-range: U+2C7, U+2D8-2D9, U+2DB, U+307, U+1400-167F, U+18B0-18F5, U+25CC, U+11AB0-11ABF; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: local("Google Sans Regular"), local("GoogleSans-Regular"), url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlopynAESo4b4o.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: local("Google Sans Regular"), local("GoogleSans-Regular"), url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlhpynAESo4b4o.woff2") format("woff2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlkpynAESo4b4o.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl0pynAESo4b4o.woff2") format("woff2"); unicode-range: U+30E, U+1200-1399, U+2D80-2DDE, U+AB01-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl6pynAESo4b4o.woff2") format("woff2"); unicode-range: U+589, U+10A0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D2F, U+2E31; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: local("Google Sans Regular"), local("GoogleSans-Regular"), url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlppynAESo4b4o.woff2") format("woff2"); unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: local("Google Sans Regular"), local("GoogleSans-Regular"), url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlmpynAESo4b4o.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl-pynAESo4b4o.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+A80-AFF, U+200C-200D, U+20B9, U+25CC, U+A830-A839; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlGpynAESo4b4o.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+A01-A76, U+200C-200D, U+20B9, U+25CC, U+262C, U+A830-A839; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: local("Google Sans Regular"), local("GoogleSans-Regular"), url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlnpynAESo4b4o.woff2") format("woff2"); unicode-range: U+307-308, U+590-5FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl_pynAESo4b4o.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+B83, U+C80-CF3, U+1CD0, U+1CD2-1CD3, U+1CDA, U+1CF2, U+1CF4, U+200C-200D, U+20B9, U+25CC, U+A830-A835; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlupynAESo4b4o.woff2") format("woff2"); unicode-range: U+1780-17FF, U+19E0-19FF, U+200C-200D, U+25CC; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlspynAESo4b4o.woff2") format("woff2"); unicode-range: U+E81-EDF, U+200C-200D, U+25CC; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl9pynAESo4b4o.woff2") format("woff2"); unicode-range: U+307, U+323, U+951-952, U+964-965, U+B83, U+D00-D7F, U+1CDA, U+1CF2, U+200C-200D, U+20B9, U+25CC, U+A830-A832; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl8pynAESo4b4o.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+B01-B77, U+1CDA, U+1CF2, U+200C-200D, U+20B9, U+25CC; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl4pynAESo4b4o.woff2") format("woff2"); unicode-range: U+964-965, U+D81-DF4, U+1CF2, U+200C-200D, U+25CC, U+111E1-111F4; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJkLpynAESo4b4o.woff2") format("woff2"); unicode-range: U+1-C, U+E-1F, U+7F-9F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlzpynAESo4b4o.woff2") format("woff2"); unicode-range: U+964-965, U+B82-BFA, U+200C-200D, U+20B9, U+25CC; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJl5pynAESo4b4o.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+B83, U+C00-C7F, U+1CD5-1CD6, U+1CD8, U+1CDA, U+1CF2, U+200C-200D, U+25CC; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlxpynAESo4b4o.woff2") format("woff2"); unicode-range: U+2D7, U+303, U+331, U+E01-E5B, U+200C-200D, U+25CC; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: local("Google Sans Regular"), local("GoogleSans-Regular"), url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlqpynAESo4b4o.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: local("Google Sans Regular"), local("GoogleSans-Regular"), url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJlrpynAESo4b4o.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Google Sans"; font-style: normal; font-weight: 400; src: local("Google Sans Regular"), local("GoogleSans-Regular"), url("https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIJllpynAESo4.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--icJwSlrSjClJVqFnaoKQk4Erc4zND9fMQjsfMZJ0d2----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-c005ab29-6d0b-43bb-9878-50fda20df68c@mhtml.blink
+
+@charset "utf-8";
+
+@import url("https://fonts.googleapis.com/css?family=Google+Sans");
+
+.docs-ml-promotion { z-index: 1002; }
+
+.docs-ml-header { z-index: 1; }
+
+.docs-ml-icon { direction: ltr; display: inline-block; text-align: left; overflow: hidden; position: relative; vertical-align: middle; }
+
+.docs-ml-img::before { content: url("https://ssl.gstatic.com/docs/common/mobileweb_sprite1.png"); }
+
+.docs-ml-img-container { height: 156px; position: absolute; width: 36px; }
+
+.docs-ml-docs-logo-icon { left: 0px; top: -36px; }
+
+.docs-ml-sheets-logo-icon { left: 0px; top: 0px; }
+
+.docs-ml-slides-logo-icon { left: 0px; top: -96px; }
+
+.docs-ml-arrow-back-icon { left: 0px; top: -132px; }
+
+.docs-ml-edit-icon { left: 0px; top: -72px; }
+
+@media screen and (-webkit-min-device-pixel-ratio: 2) {
+  .docs-ml-img { content: url("https://ssl.gstatic.com/docs/common/mobileweb_sprite1.png"); }
+  .docs-ml-img-container { height: 156px; position: absolute; width: 36px; }
+  .docs-ml-docs-logo-icon { left: 0px; top: -36px; }
+  .docs-ml-sheets-logo-icon { left: 0px; top: 0px; }
+  .docs-ml-slides-logo-icon { left: 0px; top: -96px; }
+  .docs-ml-arrow-back-icon { left: 0px; top: -132px; }
+  .docs-ml-edit-icon { left: 0px; top: -72px; }
+}
+
+.docs-ml-header { background: var(--gm3-sys-color-surface-container-low,#f8fafd); border-bottom: 1px solid var(--gm3-sys-color-outline-variant,#c4c7c5); box-shadow: 0 1px 1px color-mix(in sRGB,var(--gm3-sys-color-shadow,#000) 10%,transparent); box-sizing: border-box; font-family: "Google Sans", Roboto, Arial, sans-serif, RobotoDraft, Helvetica; padding: 4px 0px; position: fixed; left: 0px; top: 0px; width: 100%; }
+
+.docs-ml-header-icon { height: 24px; opacity: 0.6; width: 24px; }
+
+.docs-ml-header-icon-container { padding: 12px; }
+
+.docs-ml-header-item { display: inline-block; vertical-align: middle; }
+
+.docs-ml-header-drive-link { padding-left: 4px; }
+
+body[dir="rtl"] .docs-ml-arrow-back-dir { transform: scaleX(-1); }
+
+.docs-ml-header-document-title { box-sizing: border-box; line-height: 1.5rem; padding: 0px 12px; width: calc(100% - 104px); }
+
+.docs-ml-header-document-title-text { font-size: 20px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.docs-ml-header-edit-button { float: right; padding-right: 4px; }
+
+.docs-ml-promotion { background: var(--gm3-sys-color-surface,#fff); bottom: 0px; box-shadow: 0 4px 12px color-mix(in sRGB,var(--gm3-sys-color-shadow,#000) 40%,transparent); font-family: "Google Sans", Roboto, Arial, sans-serif, RobotoDraft, Helvetica; left: 0px; position: fixed; width: 100%; }
+
+.docs-ml-promotion-off-screen { transform: translateY(100%); }
+
+.docs-ml-promotion-shown { transform: translateY(0px); transition: transform 333ms cubic-bezier(0.4, 0, 0.2, 1); }
+
+.docs-ml-promotion-dismissed { transform: translateY(100%); box-shadow: none; }
+
+.docs-ml-promotion-no-horizontal-scroll { overflow-x: hidden; }
+
+.docs-ml-promotion-header { display: table; padding: 24px 24px 0px; }
+
+.docs-ml-promotion-app-icon-container { display: table-cell; }
+
+.docs-ml-promotion-app-icon { height: 36px; width: 36px; }
+
+@media (min-width: 600px) {
+  .docs-ml-promotion-app-icon { transform: scale(1.33); }
+}
+
+.docs-ml-promotion-text { display: table-cell; padding-left: 20px; vertical-align: top; }
+
+.docs-ml-promotion-text-heading { color: var(--gm3-sys-color-on-surface,#1f1f1f); font-size: 1rem; font-weight: 700; padding-bottom: 7px; }
+
+.docs-ml-promotion-text-body { color: var(--gm3-sys-color-on-surface,#1f1f1f); font-size: 0.875rem; }
+
+.docs-ml-promotion-action-row { float: right; margin-top: 6px; padding: 8px 24px; }
+
+.docs-ml-promotion-action-row-desktop { margin-top: 6px; }
+
+.docs-ml-promotion-action-container { display: inline-block; height: 48px; margin: 6px 4px; vertical-align: middle; }
+
+.docs-ml-promotion-action-button { display: inline-block; font-size: 0.875rem; font-weight: 500; padding: 9px 12px; vertical-align: middle; }
+
+.docs-ml-promotion-action-button-wrapper:focus { outline-color: var(--gm3-sys-color-outline-variant,#c4c7c5); }
+
+.docs-ml-promotion-action-button.docs-ml-promotion-yes-button { background-color: var(--gm3-sys-color-primary,#0b57d0); border-radius: 4px; color: var(--gm3-sys-color-on-primary,#fff); border: 1px solid transparent; }
+
+.docs-ml-promotion-action-button.docs-ml-promotion-yes-button:active { background-color: color-mix(in srgb,var(--gm3-sys-color-on-primary,#fff) 10%,var(--gm3-sys-color-primary,#0b57d0)); }
+
+.docs-ml-promotion-action-button.docs-ml-promotion-no-button { background-color: var(--gm3-sys-color-surface-container-low,#f8fafd); color: var(--gm3-sys-color-on-surface-variant,#444746); border-radius: 4px; border: 1px solid var(--gm3-sys-color-outline-variant,#c4c7c5); }
+
+.docs-ml-promotion-action-button.docs-ml-promotion-no-button:active { background-color: color-mix(in srgb,var(--gm3-sys-color-on-surface,#1f1f1f) 10%,var(--gm3-sys-color-surface-container-low,#f8fafd)); }
+
+.docs-ml-promotion.desktop { text-align: center; }
+
+@media (orientation: portrait) {
+  .docs-ml-promotion.desktop { padding-top: 56px; padding-bottom: 80px; }
+}
+
+@media (orientation: landscape) {
+  .docs-ml-promotion.desktop { padding-top: 36px; padding-bottom: 56px; }
+}
+
+.docs-ml-promotion-heading-desktop { font-family: "Google Sans", Roboto, Arial, sans-serif; font-size: 18px; font-weight: 700; color: var(--gm3-sys-color-on-surface,#1f1f1f); padding-top: 18px; padding-bottom: 10px; line-height: 1.5; max-width: 360px; margin: 0px auto; }
+
+@media (orientation: landscape) {
+  .docs-ml-promotion-heading-desktop { padding-top: 0px; max-width: none; }
+}
+
+.docs-ml-promotion-text-body-desktop { font-size: 0.875rem; line-height: 1.5; color: var(--gm3-sys-color-on-surface-variant,#444746); padding-bottom: 10px; }
+
+.docs-icon.docs-ml-promotion-desktop-icon { height: 40px; width: 40px; transform: scale(2.5); transform-origin: center top; }
+
+.docs-icon-ml-promotion-icon-container-desktop { height: 100px; width: 100px; margin-left: auto; margin-right: auto; }
+
+@media (orientation: landscape) {
+  .docs-icon-ml-promotion-icon-container-desktop { display: inline-block; vertical-align: top; }
+  .docs-ml-promotion-description-desktop { display: inline-block; vertical-align: top; text-align: left; padding-left: 39px; max-width: 645px; }
+}
+
+@media (orientation: landscape) {
+  .docs-ml-promotion-action-row-desktop { margin-left: -8px; }
+}
+
+.docs-ml-promotion-action-row-desktop .docs-ml-promotion-action-container { margin: 6px 8px; font-family: "Google Sans", Roboto, Arial, sans-serif; }
+
+.docs-ml-promotion-action-row-desktop .docs-ml-promotion-action-button-wrapper:focus { outline: none; }
+
+.docs-ml-promotion-action-button.docs-ml-promotion-yes-button.docs-ml-promotion-app-themed { border-radius: 4px; box-shadow: none; box-sizing: border-box; font-family: "Google Sans", Roboto, Arial, sans-serif, RobotoDraft, Helvetica; font-weight: 500; font-size: 0.875rem; height: 36px; letter-spacing: 0.00625rem; line-height: 1rem; padding: 9px 24px 11px; background: var(--gm3-sys-color-primary,#0b57d0); color: var(--gm3-sys-color-on-primary,#fff); border: 1px solid transparent !important; }
+
+.docs-ml-promotion-action-button.docs-ml-promotion-no-button.docs-ml-promotion-app-themed { border-radius: 4px; box-shadow: none; box-sizing: border-box; font-family: "Google Sans", Roboto, Arial, sans-serif, RobotoDraft, Helvetica; font-weight: 500; font-size: 0.875rem; height: 36px; letter-spacing: 0.00625rem; line-height: 1rem; padding: 9px 24px 11px; background: var(--gm3-sys-color-surface,#fff); color: var(--gm3-sys-color-primary,#0b57d0); border: 1px solid var(--gm3-sys-color-outline-variant,#c4c7c5) !important; }
+
+.docs-ml-promotion-action-button-wrapper:focus .docs-ml-promotion-action-button.docs-ml-promotion-yes-button.docs-ml-promotion-app-themed { color: var(--gm3-sys-color-on-primary,#fff); background: linear-gradient(rgba(var(--gm3-sys-color-on-primary-rgb,255,255,255),.1),rgba(var(--gm3-sys-color-on-primary-rgb,255,255,255),.1)),var(--gm3-sys-color-primary,#0b57d0); box-shadow: 0 1px 3px 1px rgba(var(--gm3-sys-color-primary-rgb,11,87,208),.15); }
+
+.docs-ml-promotion-action-button-wrapper:focus .docs-ml-promotion-action-button.docs-ml-promotion-no-button.docs-ml-promotion-app-themed { border-radius: 4px; box-shadow: none; box-sizing: border-box; font-family: "Google Sans", Roboto, Arial, sans-serif, RobotoDraft, Helvetica; font-weight: 500; font-size: 0.875rem; height: 36px; letter-spacing: 0.00625rem; line-height: 1rem; padding: 9px 24px 11px; background: linear-gradient(rgba(var(--gm3-sys-color-on-primary-container-rgb,8,66,160),.1),rgba(var(--gm3-sys-color-on-primary-container-rgb,8,66,160),.1)),var(--gm3-sys-color-primary-container,#d3e3fd); border: 1px solid var(--gm3-sys-color-primary-container,#d3e3fd) !important; }
+
+.docsshared-no-download .docsshared-no-select-when-no-download, .docsshared-no-select { -webkit-user-drag: none; user-select: none; }
+
+.docsshared-disable-image-copy canvas, .docsshared-disable-image-copy image, .docsshared-disable-image-copy img { pointer-events: none; }
+------MultipartBoundary--icJwSlrSjClJVqFnaoKQk4Erc4zND9fMQjsfMZJ0d2----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-38d58472-f56d-4f6e-acce-1e8431aae888@mhtml.blink
+
+@charset "utf-8";
+
+html { overflow: auto; }
+
+body { margin: 0px; overflow: hidden; overflow-wrap: break-word; }
+
+.app-container { height: 100%; margin-top: 57px; overflow: auto; }
+
+.doc { padding: 20px 12px 0px; position: relative; }
+
+.doc .doc-content { margin: auto; padding: 24px 0px !important; max-width: 770px !important; }
+------MultipartBoundary--icJwSlrSjClJVqFnaoKQk4Erc4zND9fMQjsfMZJ0d2------
